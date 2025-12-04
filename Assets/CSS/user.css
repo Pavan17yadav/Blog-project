@@ -1,0 +1,371 @@
+body {
+    margin: 0;
+    padding: 0;
+    height: 100%;
+    overflow: hidden;
+}
+
+.postBody {
+    background-color: #f8fdff;
+    padding: 70px 30px 0px 30px;
+    position: relative;
+    min-height: 945px;
+    overflow-y: auto; 
+    height: 100vh;
+}
+
+.navbar {
+    background-color: #104056;
+    height: 60px;
+}
+#logo i{
+    color: #1abc9c;
+}
+
+#myAlert {
+    position: fixed;
+    top: 70px;
+    right: 30px;
+    font-size: 17px;
+}
+.carousel-indicators li {
+    list-style: none;
+}
+
+#allPosts {
+    position: absolute;
+    left: 62px;
+    border: 2px solid #104056;
+    color: #104056;
+}
+
+#allPosts:hover {
+    background-color: #104056;
+    color: white;
+}
+.uploadButton {
+    background-color: #104056;
+    color: white;
+}
+.uploadButton:hover {
+    background-color: #0b2a38;
+    color: white;
+}
+#logo {
+    font-size: 24px;
+    font-weight: bold;
+    color: #ecf0f1;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    cursor: pointer;
+}
+
+.postBodyHeader {
+    background-color: #104056;
+}
+
+.result {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+    margin: 63px 0px 0px 23px;
+}
+
+.readmore {
+    border: none;
+    color: #104056;
+    box-shadow: 0px 0px 2px #104056;
+}
+
+.readmore:hover {
+    background-color: #104056;
+    color: white;
+    border: none;
+}
+
+.post {
+    width: 432px;
+    height: 500px;
+    border: none;
+    box-shadow: 0px 1px 5px gray;
+    transition: all 0.5s;
+}
+
+.post:hover {
+    transform: scale(1.03);
+}
+
+.post img {
+    height: 45%;
+}
+.categories.active {
+    background-color: #e0f5ff;
+}
+.categories:hover {
+    background-color: #effaff;
+}
+#archived.active {
+    background-color: #e0f5ff;
+}
+#archived:hover {
+    background-color: #effaff;
+}
+.sideCard {
+    list-style: none;
+    font-size: 20px;
+    border-bottom:1px solid rgb(214, 214, 214);
+}
+.cat-list, .info-list {
+    padding: 0px;
+    border-radius: 10px;
+    overflow: hidden;
+}
+.cardheader {
+    padding: 20px 0px;
+    background-color: #104056;
+    color:white;
+    border-radius: 10px;
+    overflow: hidden;
+}
+.categoriesCard {
+    background-color: #f7f7f7;
+    position: fixed;
+    top: 140px;
+    right: 60px;
+    width: 370px;
+    box-shadow: 0px 1px 10px gray;
+
+}
+.archivesCard {
+    background-color: #f7f7f7;
+    position: fixed;
+    top: 650px;
+    right: 60px;
+    width: 370px;
+    box-shadow: 0px 1px 10px gray;
+}
+
+.reactionIcons {
+    cursor: pointer;
+}
+
+#categoryView {
+    width: fit-content;
+}
+
+#idValue {
+    display: none;
+}
+
+#postDisplayModal {
+    border: none;
+}
+
+.crossBtn {
+    position: absolute;
+    right: 30;
+    top: 30;
+    font-size: 20px;
+}
+
+.postIDmodal {
+    display: none;
+}
+
+.commentsIcon {
+    margin-top: 20px;
+    font-size: 27px;
+}
+.comment-section {
+    max-height: 200px;   
+    min-height: 50px;    
+    overflow-y: auto;     
+    overflow-x: hidden;   
+    padding: 5px;
+    border-radius: 10px;
+}
+
+#modalClose {
+    background-color: transparent;
+    border: none;
+    position: absolute;
+    top: -50px;
+    right: -45px;
+}
+
+.crossIcon {
+    background-color: white;
+    padding: 0px 6px;
+    font-size: 35px;
+    border-radius: 100%;
+}
+
+.profile {
+    font-size: 35px;
+}
+
+.profileSpanItem {
+    position: absolute;
+    right: 2px;
+}
+
+.commentDelete {
+    font-size: 24px;
+    cursor: pointer;
+}
+
+.commentEdit {
+    font-size: 22px;
+    cursor: pointer;
+}
+
+.like,
+.dislike {
+    text-decoration-line: none;
+    font-size: 18px;
+}
+
+#carouselExampleIndicators {
+    opacity: 2;
+    width: 1400px;
+    padding: 0px 20px;
+    margin: 0px 20px 20px 0px;
+}
+
+#carouselExampleIndicators img {
+    width: 100%;
+    height: 600px;
+}
+
+.carousel-item {
+    position: relative;
+}
+
+.carousel-item img {
+    width: 100%;
+    height: auto;
+    display: block;
+}
+
+.carousel-item .overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.5);
+    z-index: 1;
+}
+
+.carousel-caption {
+    position: absolute;
+    z-index: 2;
+    color: white;
+    text-shadow: 0 0 10px rgba(0, 0, 0, 0.7);
+}
+.page-number {
+    border:1px solid black;
+}
+.page-number:hover {
+    background-color: #6096ad;
+}
+.page-number.active {
+    background-color: #104056;
+    color:white;
+}
+.postCategories {
+    background-color: #dff5ff;
+    color:#104056
+}
+.userpageTable {
+    font-size: 20px;
+}
+.contactheader, .uploadheader {
+    color: #104056;
+}
+#contactSubmit{
+    background-color: #104056;
+    color: white;
+    padding: 5px 20px;
+}
+.profileSpanItem li i {
+    color:#1a668a;
+    font-size: medium;
+}
+.contactX {
+    position: absolute;
+    padding: 7px 10px;
+    top: -13px;
+    right: -12px;
+    background-color: #104056;
+    color: white;
+    border-radius: 100%;
+    font-size: 17px;
+}
+.invalid-field {
+    border: 1px solid rgb(255, 0, 0, 0.5);
+}
+
+.ddMenu:hover {
+    background-color: #051f2c
+}
+.postViewX {
+    position: absolute;
+    top: 8px;
+    right: 5px;
+    background-color: #104056;
+    color: white;
+    padding: 5px 10px;
+    border-radius: 50%;
+    font-size: 27px;
+}
+.postDisplay {
+    background-color: #f3faef;
+    border-radius: 4%;
+}
+.commentsView {
+    max-height: 200px;
+    overflow: auto;
+    background-color: #ddf0f0;
+}
+.userImage{
+    width: 48px;
+    height: 48px;
+    border-radius: 25px
+}
+.userModalIcon {
+    font-size: 117px;
+    margin-left: 152px;
+}
+.imageX {
+    position: absolute;
+    right: 199px;
+    padding: 3px 7px;
+    border-radius: 15px;
+    font-size: 23px;
+}
+.userModalImage {
+    width: 117px;
+    height: 117px;
+    border-radius: 58px;
+    margin-left: 153px;
+    border: 1px solid rgb(192, 192, 192);
+}
+.commentSubmit {
+    background-color: #104056;
+    color: white;
+}
+.commentSubmit:hover {
+    background-color: #093144;
+    color: white;
+}
+.categories, #archived {
+    cursor: pointer;
+}
+.archivedPost {
+    cursor: pointer;
+}
+.archivedPost :hover {
+    transform: scale(1.1);
+}
